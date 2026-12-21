@@ -1,6 +1,6 @@
 <!--
   ============================================================================
-  ALEXANDER NZAYWA (@uchih-a) — PIXEL-ART GITHUB PROFILE README
+  (@uchih-a) — PIXEL-ART GITHUB PROFILE README
   Theme: CRT Terminal / Matrix Neon Green (#39FF70 on #050B08)
   ============================================================================
   NOTE: Before publishing to https://github.com/uchih-a/uchih-a, verify the
@@ -11,7 +11,7 @@
 <div align="center">
 
 <!-- SECTION 01: HERO / INTRODUCTION -->
-<img src="./assets/banner.png" alt="Alexander Nzaywa — Data Engineer and Data Scientist pixel-art terminal banner" width="100%" />
+<img src="./assets/banner.png" alt="Data Engineer and Data Scientist pixel-art terminal banner" width="100%" />
 
 <br />
 
@@ -27,11 +27,11 @@
 <!-- SECTION 02: ABOUT ME -->
 ### `> 02 // ABOUT_ME`
 
-I'm **Alexander Nzaywa**, a **Data Engineer** and **Data Scientist** focused on turning raw, messy datasets into reliable data systems, analytical products, and machine learning solutions. My work spans data engineering, predictive modeling, database design, and business intelligence—driven by curiosity and a commitment to continuous learning.
+I'm **Uchiha**, a **Data Engineer** and **Data Scientist** focused on turning raw, messy datasets into reliable data systems, analytical products, and machine learning solutions. My work spans data engineering, predictive modeling, database design, and business intelligence—driven by curiosity and a commitment to continuous learning.
 
 ```yaml
 # uchih-a@github:~/status.yml
-developer:    Alexander Nzaywa
+developer:    Mutsala Nzaywa
 role:         Data Engineer | Data Scientist
 focus_areas:  [Data Engineering, Data Science, Machine Learning, AI, Database Engineering, BI]
 core_stack:   [Python, SQL, R, TensorFlow, Keras, Pandas, Power BI, Excel, Docker/Podman, DHIS2]
@@ -214,7 +214,6 @@ Create `.github/workflows/snake.yml` in your `uchih-a/uchih-a` repository using 
   [>] Data Warehousing           (dimensional modeling, schemas)
   [>] ETL Pipelines              (orchestration, data quality, reliability)
   [>] Cloud Technologies         (scalable data & analytics workloads)
-  [>] ML Deployment              (serving, monitoring, reproducibility)
 ──────────────────────────────────────────────────────────
 ```
 
