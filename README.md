@@ -220,28 +220,15 @@ Create `.github/workflows/snake.yml` in your `uchih-a/uchih-a` repository using 
 
 ---
 
-<!-- SECTION 08: CERTIFICATIONS AND ACHIEVEMENTS -->
-### `> 08 // CERTIFICATIONS_&_ACHIEVEMENTS`
-
-| Credential / Recognition | Issuer / Platform | Link |
-| :--- | :--- | :--- |
-| **Data Structures and Algorithms** | Coursera | `[Add credential URL]` |
-| **DHIS2 and HIV Indicators** | University of Nairobi | `[Add credential URL]` |
-| **Advanced Excel** | Microsoft | `[Add credential URL]` |
-| **Python Skill Badges** | Kaggle | `[Add profile/badge URL]` |
-| **Traffic Prediction Model Recognition** | Recognition / Project Award | `[Add reference URL if public]` |
-
----
-
-<!-- SECTION 09: CONTACT AND SOCIAL LINKS -->
-### `> 09 // CONNECT`
+<!-- SECTION 08: CONTACT AND SOCIAL LINKS -->
+### `> 08 // CONNECT`
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB_%40uchih--a-%E2%86%97-0B2415?style=for-the-badge&logo=github&logoColor=39FF70&labelColor=050B08)](https://github.com/uchih-a)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN_ADD_URL-%E2%86%97-0B2415?style=for-the-badge&logo=linkedin&logoColor=39FF70&labelColor=050B08)](#)
-[![Email](https://img.shields.io/badge/EMAIL_ADD_ADDRESS-%E2%86%97-0B2415?style=for-the-badge&logo=gmail&logoColor=39FF70&labelColor=050B08)](#)
-[![Website](https://img.shields.io/badge/WEBSITE_OPTIONAL-%E2%86%97-0B2415?style=for-the-badge&logo=googlechrome&logoColor=39FF70&labelColor=050B08)](#)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN_ADD_URL-%E2%86%97-0B2415?style=for-the-badge&logo=linkedin&logoColor=39FF70&labelColor=050B08)](https://www.linkedin.com/in/mutsala-nzaywa-6a198728a/)
+[![Email](https://img.shields.io/badge/EMAIL_ADD_ADDRESS-%E2%86%97-0B2415?style=for-the-badge&logo=gmail&logoColor=39FF70&labelColor=050B08)](mutsalaalexander6@gmail.com)
+[![Website](https://img.shields.io/badge/WEBSITE_OPTIONAL-%E2%86%97-0B2415?style=for-the-badge&logo=googlechrome&logoColor=39FF70&labelColor=050B08)](https://portfolio-uchih-as-projects.vercel.app/)
 
 </div>
 
